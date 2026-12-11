@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Raw & processed datasets (re-fetch via src/data/fetch_data.py)
+data/raw/*.csv
+data/processed/*.csv
+data/processed/*.npy
+data/processed/*.npz
+data/processed/*.parquet
+
+# OS & editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

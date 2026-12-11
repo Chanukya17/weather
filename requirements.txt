@@ -1,0 +1,26 @@
+# Core ML
+tensorflow>=2.16
+keras>=3.0
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.4
+joblib>=1.4
+
+# API
+fastapi>=0.111
+uvicorn[standard]>=0.29
+pydantic>=2.7
+python-dotenv>=1.0
+
+# HTTP (async fetch from Open-Meteo)
+httpx>=0.27
+
+# Testing
+pytest>=8.2
+pytest-asyncio>=0.23
+httpx>=0.27   # also used by TestClient
+
+# Notebooks (optional)
+jupyter>=1.0
+matplotlib>=3.9
+seaborn>=0.13
